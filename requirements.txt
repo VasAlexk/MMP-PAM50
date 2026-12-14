@@ -1,0 +1,12 @@
+torch
+torchvision
+numpy
+pandas
+scikit-learn
+matplotlib
+tqdm
+timm
+huggingface_hub
+pillow
+openslide-python
+scikit-image
